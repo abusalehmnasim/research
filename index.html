@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Research Portfolio — Shwapno: Retail Strategy & Customer Loyalty in Bangladesh</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1a1a2e;
+    --ink-muted: #4a4a6a;
+    --ink-faint: #8888aa;
+    --page: #faf9f6;
+    --paper: #ffffff;
+    --accent: #1d4e89;
+    --accent-light: #e8f0fc;
+    --accent-gold: #b8860b;
+    --gold-light: #fdf8e8;
+    --rule: #d8d4c8;
+    --tag-bg: #f0ede6;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Source Serif 4', Georgia, serif;
+    background: var(--page);
+    color: var(--ink);
+    line-height: 1.7;
+    font-size: 17px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  /* NAV */
+  nav {
+    position: sticky; top: 0; z-index: 100;
+    background: var(--paper);
+    border-bottom: 1px solid var(--rule);
+    padding: 0 2rem;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 56px;
+  }
+  .nav-brand {
+    font-family: 'DM Mono', monospace;
+    font-size: 13px;
+    color: var(--ink-muted);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .nav-links { display: flex; gap: 2rem; }
+  .nav-links a {
+    font-size: 14px;
+    color: var(--ink-muted);
+    font-family: 'DM Mono', monospace;
+    letter-spacing: 0.04em;
+  }
+  .nav-links a:hover { color: var(--accent); text-decoration: none; }
+
+  /* HERO */
+  .hero {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 6rem 2rem 4rem;
+    position: relative;
+  }
+  .hero-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--accent-gold);
+    margin-bottom: 1.5rem;
+    display: flex; align-items: center; gap: 0.75rem;
+  }
+  .hero-label::before {
+    content: '';
+    display: inline-block;
+    width: 32px; height: 1px;
+    background: var(--accent-gold);
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(2rem, 4.5vw, 3.4rem);
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--ink);
+    margin-bottom: 0.5rem;
+  }
+  .hero h1 em {
+    font-style: italic;
+    color: var(--accent);
+  }
+  .hero-subtitle {
+    font-size: 1.1rem;
+    color: var(--ink-muted);
+    font-weight: 300;
+    margin-top: 0.75rem;
+    margin-bottom: 2rem;
+    max-width: 680px;
+  }
+  .hero-meta {
+    display: flex; flex-wrap: wrap; gap: 1rem;
+    border-top: 1px solid var(--rule);
+    padding-top: 1.5rem;
+    font-size: 14px;
+    color: var(--ink-muted);
+    font-family: 'DM Mono', monospace;
+  }
+  .hero-meta span { display: flex; align-items: center; gap: 0.4rem; }
+  .tag {
+    display: inline-block;
+    background: var(--tag-bg);
+    color: var(--ink-muted);
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    padding: 4px 10px;
+    border-radius: 3px;
+    text-transform: uppercase;
+  }
+  .tag.accent { background: var(--accent-light); color: var(--accent); }
+  .tag.gold { background: var(--gold-light); color: var(--accent-gold); }
+
+  /* MAIN */
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 2rem 6rem;
+  }
+
+  /* ABSTRACT CARD */
+  .abstract-card {
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-left: 4px solid var(--accent);
+    padding: 2rem 2.5rem;
+    margin: 2.5rem 0;
+    border-radius: 0 6px 6px 0;
+  }
+  .abstract-card h2 {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--accent);
+    margin-bottom: 1rem;
+  }
+  .abstract-card p {
+    font-size: 15.5px;
+    line-height: 1.8;
+    color: var(--ink-muted);
+    font-style: italic;
+  }
+
+  /* SECTION */
+  .section { margin: 3.5rem 0; }
+  .section-header {
+    display: flex; align-items: baseline; gap: 1rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--rule);
+  }
+  .section-num {
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    color: var(--accent-gold);
+    min-width: 28px;
+  }
+  .section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .section p {
+    font-size: 16px;
+    line-height: 1.85;
+    color: #2e2e4a;
+    margin-bottom: 1rem;
+  }
+  .section p:last-child { margin-bottom: 0; }
+
+  /* HYPOTHESES */
+  .hypothesis-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+  }
+  .hyp-card {
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    padding: 1.25rem 1.5rem;
+    position: relative;
+  }
+  .hyp-num {
+    font-family: 'DM Mono', monospace;
+    font-size: 22px;
+    font-weight: 500;
+    color: var(--accent-light);
+    position: absolute;
+    top: 1rem; right: 1.25rem;
+    line-height: 1;
+    color: #b8cce4;
+  }
+  .hyp-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--accent);
+    margin-bottom: 0.5rem;
+  }
+  .hyp-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--ink-muted);
+    font-style: italic;
+    margin: 0;
+  }
+
+  /* FRAMEWORK DIAGRAM */
+  .framework-box {
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    padding: 2rem;
+    margin: 1.5rem 0;
+    overflow-x: auto;
+  }
+  .fw-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+  }
+  .fw-col-header {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--ink-faint);
+    padding-bottom: 0.75rem;
+    text-align: center;
+    border-bottom: 1px solid var(--rule);
+  }
+  .fw-cell {
+    padding: 0.75rem 0.5rem;
+    text-align: center;
+    vertical-align: middle;
+  }
+  .fw-node {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    font-family: 'Source Serif 4', serif;
+    line-height: 1.3;
+  }
+  .fw-node.iv { background: var(--accent-light); color: var(--accent); border: 1px solid #b8cce4; }
+  .fw-node.med { background: var(--gold-light); color: var(--accent-gold); border: 1px solid #dfc97a; }
+  .fw-node.mod { background: #f0ede6; color: #7a5c28; border: 1px solid #c8b890; font-size: 12px; }
+  .fw-node.dv { background: #eaf3e8; color: #2d6a2d; border: 1px solid #8fc48f; }
+  .fw-arrow { color: var(--ink-faint); font-size: 20px; padding: 0 0.25rem; }
+
+  /* METHODOLOGY */
+  .method-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+  }
+  .method-item {
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    padding: 1.25rem;
+  }
+  .method-item .mi-icon {
+    font-size: 22px;
+    margin-bottom: 0.75rem;
+    display: block;
+  }
+  .method-item h3 {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--ink-faint);
+    margin-bottom: 0.4rem;
+  }
+  .method-item p {
+    font-size: 14px;
+    color: var(--ink-muted);
+    line-height: 1.5;
+    margin: 0;
+  }
+
+  /* REFERENCES */
+  .ref-list { margin-top: 1.25rem; }
+  .ref-item {
+    font-size: 14px;
+    color: var(--ink-muted);
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--rule);
+    line-height: 1.7;
+    padding-left: 1.5rem;
+    text-indent: -1.5rem;
+  }
+  .ref-item:last-child { border-bottom: none; }
+
+  /* CTA STRIP */
+  .cta-strip {
+    background: var(--accent);
+    border-radius: 8px;
+    padding: 2rem 2.5rem;
+    margin: 3rem 0;
+    display: flex; align-items: center; justify-content: space-between; gap: 1.5rem;
+    flex-wrap: wrap;
+  }
+  .cta-strip p {
+    color: #e8f0fc;
+    font-size: 15px;
+    margin: 0;
+    font-style: italic;
+  }
+  .cta-strip strong { color: #fff; font-style: normal; }
+  .cta-btn {
+    background: #fff;
+    color: var(--accent);
+    font-family: 'DM Mono', monospace;
+    font-size: 13px;
+    letter-spacing: 0.06em;
+    padding: 0.65rem 1.5rem;
+    border-radius: 4px;
+    white-space: nowrap;
+    font-weight: 500;
+  }
+  .cta-btn:hover { background: var(--accent-light); text-decoration: none; }
+
+  /* AUTHOR */
+  .author-section {
+    display: flex; align-items: center; gap: 1.5rem;
+    padding: 2rem 0;
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    margin: 3rem 0;
+  }
+  .author-avatar {
+    width: 60px; height: 60px; border-radius: 50%;
+    background: var(--accent-light);
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--accent);
+    flex-shrink: 0;
+  }
+  .author-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    color: var(--ink);
+    margin-bottom: 0.2rem;
+  }
+  .author-info p {
+    font-size: 14px; color: var(--ink-muted); margin: 0;
+    font-style: italic;
+  }
+
+  /* FOOTER */
+  footer {
+    border-top: 1px solid var(--rule);
+    padding: 2rem;
+    text-align: center;
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    color: var(--ink-faint);
+    letter-spacing: 0.06em;
+  }
+
+  @media (max-width: 600px) {
+    .hero { padding: 3rem 1.25rem 2.5rem; }
+    .container { padding: 0 1.25rem 4rem; }
+    .abstract-card { padding: 1.25rem 1.5rem; }
+    .cta-strip { padding: 1.5rem; }
+    nav { padding: 0 1.25rem; }
+    .nav-links { gap: 1.25rem; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <span class="nav-brand">Research Paper</span>
+  <div class="nav-links">
+    <a href="#abstract">Abstract</a>
+    <a href="#framework">Framework</a>
+    <a href="#hypotheses">Hypotheses</a>
+    <a href="#references">References</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-label">Business Research Methodology &nbsp;·&nbsp; Assignment 01</div>
+  <h1>Retail Strategy &amp; Customer Loyalty<br>in <em>Bangladesh's</em> Modern Grocery Sector</h1>
+  <p class="hero-subtitle">A Theoretical Framework for Shwapno's Sustainable Market Leadership</p>
+  <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-bottom:1.5rem;">
+    <span class="tag accent">Emerging Market Retail</span>
+    <span class="tag">Consumer Behavior</span>
+    <span class="tag">Service Quality</span>
+    <span class="tag gold">Brand Trust</span>
+    <span class="tag">Bangladesh</span>
+  </div>
+  <div class="hero-meta">
+    <span>&#128197; 2025</span>
+    <span>&#128214; 10 Sections · 6 Hypotheses</span>
+    <span>&#127891; Masters Research Portfolio</span>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- Abstract -->
+  <div id="abstract" class="abstract-card">
+    <h2>Abstract</h2>
+    <p>This paper develops a theoretical framework for understanding customer loyalty in Bangladesh's organized grocery retail sector, using Shwapno as its empirical anchor. Service quality, service innovation, and brand trust are identified as independent variables; perceived value-for-money as mediator; and socioeconomic status as moderator. Six hypotheses are proposed, grounded in SERVQUAL, Zeithaml's value model, and Morgan &amp; Hunt's Commitment-Trust Theory. The framework extends Western retail theory to an emerging-market context characterized by SES heterogeneity and high price sensitivity.</p>
+  </div>
+
+  <!-- Introduction -->
+  <div id="intro" class="section">
+    <div class="section-header">
+      <span class="section-num">01</span>
+      <h2>Introduction</h2>
+    </div>
+    <p>Bangladesh's retail sector looks very different today than it did twenty years ago. For most of that history, grocery shopping meant wet markets and corner stores — informal, fragmented, deeply embedded in neighborhood life. Shwapno, the retail arm of ACI Logistics Limited, has had arguably the most dramatic journey in this transformation.</p>
+    <p>The company opened its first two stores in 2008. By 2012, it was nearly finished. Today, it operates over <strong>750 outlets</strong> and holds <strong>more than half</strong> of the organized grocery market. In 2025, it was named Most Innovative Retail Brand of the Year at the Bangladesh Retail Awards, and has posted positive EBITDA for eight consecutive years — genuinely unusual in this market.</p>
+    <p>What is missing from the academic conversation is serious attention to the consumer side of this story. What makes someone loyal to an organized grocery chain in this context? This paper builds a theoretical framework to answer that question.</p>
+  </div>
+
+  <!-- Framework -->
+  <div id="framework" class="section">
+    <div class="section-header">
+      <span class="section-num">06</span>
+      <h2>Theoretical Framework</h2>
+    </div>
+    <p>The framework integrates three independent variables feeding into customer loyalty — with service innovation operating through perceived value-for-money, and socioeconomic status moderating that mediated path.</p>
+    <div class="framework-box">
+      <table class="fw-table">
+        <thead>
+          <tr>
+            <th class="fw-col-header">Independent Variables</th>
+            <th class="fw-col-header"></th>
+            <th class="fw-col-header">Mediator</th>
+            <th class="fw-col-header"></th>
+            <th class="fw-col-header">Outcome</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="fw-cell"><span class="fw-node iv">Service Quality</span></td>
+            <td class="fw-cell fw-arrow">→</td>
+            <td class="fw-cell"></td>
+            <td class="fw-cell"></td>
+            <td class="fw-cell" rowspan="3"><span class="fw-node dv">Customer<br>Loyalty</span></td>
+          </tr>
+          <tr>
+            <td class="fw-cell"><span class="fw-node iv">Service Innovation</span></td>
+            <td class="fw-cell fw-arrow">→</td>
+            <td class="fw-cell"><span class="fw-node med">Perceived<br>Value-for-Money</span><br><small style="color:#a08030;font-size:11px;">(moderated by SES)</small></td>
+            <td class="fw-cell fw-arrow">→</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td class="fw-cell"><span class="fw-node iv">Brand Trust</span></td>
+            <td class="fw-cell fw-arrow">→</td>
+            <td class="fw-cell"></td>
+            <td class="fw-cell"></td>
+            <td></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Shwapno's operational logic maps onto this model directly: service quality is the entry point; innovations like direct farmer sourcing and the Tk 160 Beef-Potato Combo create perceived value that translates into loyalty; brand trust — built through GLOBALG.A.P. and HACCP certifications — operates as an independent loyalty driver; and SES determines how strongly price-based value signals resonate.</p>
+  </div>
+
+  <!-- Hypotheses -->
+  <div id="hypotheses" class="section">
+    <div class="section-header">
+      <span class="section-num">07</span>
+      <h2>Hypotheses</h2>
+    </div>
+    <div class="hypothesis-grid">
+      <div class="hyp-card">
+        <div class="hyp-num">H₁</div>
+        <div class="hyp-label">Service Quality</div>
+        <p>Higher perceived service quality is positively associated with greater customer loyalty.</p>
+      </div>
+      <div class="hyp-card">
+        <div class="hyp-num">H₂</div>
+        <div class="hyp-label">Service Innovation</div>
+        <p>Service innovation positively influences customer loyalty.</p>
+      </div>
+      <div class="hyp-card">
+        <div class="hyp-num">H₃</div>
+        <div class="hyp-label">Mediation (PVM)</div>
+        <p>Perceived value-for-money mediates the relationship between service innovation and customer loyalty.</p>
+      </div>
+      <div class="hyp-card">
+        <div class="hyp-num">H₄</div>
+        <div class="hyp-label">Moderation (SES)</div>
+        <p>SES moderates the PVM–loyalty link; the relationship is stronger for lower- and middle-income consumers.</p>
+      </div>
+      <div class="hyp-card">
+        <div class="hyp-num">H₅</div>
+        <div class="hyp-label">Brand Trust</div>
+        <p>Brand trust in Shwapno is positively related to customer loyalty.</p>
+      </div>
+      <div class="hyp-card">
+        <div class="hyp-num">H₆</div>
+        <div class="hyp-label">Omnichannel</div>
+        <p>Omnichannel service integration is positively associated with customer loyalty.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Methodology -->
+  <div id="methodology" class="section">
+    <div class="section-header">
+      <span class="section-num">08</span>
+      <h2>Proposed Methodology</h2>
+    </div>
+    <div class="method-grid">
+      <div class="method-item">
+        <span class="mi-icon">&#128202;</span>
+        <h3>Design</h3>
+        <p>Quantitative, deductive, cross-sectional survey design (Sekaran &amp; Bougie, 2016)</p>
+      </div>
+      <div class="method-item">
+        <span class="mi-icon">&#128101;</span>
+        <h3>Sample</h3>
+        <p>350–400 Shwapno customers across Dhaka, Chittagong &amp; Sylhet; stratified by SES</p>
+      </div>
+      <div class="method-item">
+        <span class="mi-icon">&#128203;</span>
+        <h3>Instrument</h3>
+        <p>Validated scales: RSQS, Zeithaml value scale, Chaudhuri &amp; Holbrook brand trust, Oliver loyalty</p>
+      </div>
+      <div class="method-item">
+        <span class="mi-icon">&#128269;</span>
+        <h3>Analysis</h3>
+        <p>Multiple regression; PROCESS macro for mediation; hierarchical moderated regression for H₄</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Literature Review Highlights -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">05</span>
+      <h2>Theoretical Grounding</h2>
+    </div>
+    <p>The framework draws on five interconnected bodies of literature to situate Shwapno's experience within established retail theory:</p>
+    <p><strong>Service Quality (SERVQUAL):</strong> Parasuraman, Zeithaml &amp; Berry's (1988) five-dimension model, adapted for grocery retail by Dabholkar et al. (1996) via the RSQS, anchors the service quality–loyalty relationship. Shwapno's store redesigns and staff training directly operationalize these dimensions.</p>
+    <p><strong>Value-for-Money:</strong> Zeithaml's (1988) means-end value model underpins the PVM construct. Shwapno's Tk 160 combo and transparent pricing are real-world enactments of this theory's logic — innovations that shift consumer value assessments before driving loyalty.</p>
+    <p><strong>Commitment-Trust Theory:</strong> Morgan and Hunt (1994) argue that trust reduces uncertainty and builds durable relationships. Shwapno's GLOBALG.A.P. and HACCP certifications — the first in South and Southeast Asia for a retailer — operationalize this argument at scale.</p>
+    <p><strong>SES Moderation:</strong> Sivakumar and Raj (1997) document SES as a key consumer behavior moderator. Shwapno's franchise model, enabling neighborhood-level price tailoring, reflects an implicit recognition of this dynamic.</p>
+    <p><strong>Omnichannel Integration:</strong> Verhoef, Kannan, and Inman (2015) link seamless channel integration to retention. Shwapno's SAP analytics and e-commerce expansion are consistent with this framework.</p>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-strip">
+    <p><strong>Interested in collaborating or discussing this research?</strong><br>This paper is part of a portfolio of academic work in emerging-market consumer behavior and retail strategy.</p>
+    <a href="mailto:[your-email]" class="cta-btn">Get in Touch →</a>
+  </div>
+
+  <!-- Author -->
+  <div class="author-section">
+    <div class="author-avatar">[I]</div>
+    <div class="author-info">
+      <h3>[Your Name]</h3>
+      <p>Business Research · Consumer Behavior · Emerging Markets<br>
+      [Institution] · Applying for Masters in [Field], [Year]</p>
+    </div>
+  </div>
+
+  <!-- References -->
+  <div id="references" class="section">
+    <div class="section-header">
+      <span class="section-num">Ref</span>
+      <h2>References</h2>
+    </div>
+    <div class="ref-list">
+      <p class="ref-item">Baron, R. M., &amp; Kenny, D. A. (1986). The moderator–mediator variable distinction in social psychological research. <em>Journal of Personality and Social Psychology, 51</em>(6), 1173–1182.</p>
+      <p class="ref-item">Chaudhuri, A., &amp; Holbrook, M. B. (2001). The chain of effects from brand trust and brand affect to brand performance. <em>Journal of Marketing, 65</em>(2), 81–93.</p>
+      <p class="ref-item">Dabholkar, P. A., Thorpe, D. I., &amp; Rentz, J. O. (1996). A measure of service quality for retail stores. <em>Journal of the Academy of Marketing Science, 24</em>(1), 3–16.</p>
+      <p class="ref-item">Morgan, R. M., &amp; Hunt, S. D. (1994). The commitment–trust theory of relationship marketing. <em>Journal of Marketing, 58</em>(3), 20–38.</p>
+      <p class="ref-item">Oliver, R. L. (1999). Whence consumer loyalty? <em>Journal of Marketing, 63</em>(Special Issue), 33–44.</p>
+      <p class="ref-item">Parasuraman, A., Zeithaml, V. A., &amp; Berry, L. L. (1988). SERVQUAL: A multiple-item scale for measuring consumer perceptions of service quality. <em>Journal of Retailing, 64</em>(1), 12–40.</p>
+      <p class="ref-item">Rahman, M. (2013). Determinants of superstore shopping in Bangladesh. <em>Asian Journal of Business and Management Sciences, 2</em>(11), 78–89.</p>
+      <p class="ref-item">Sekaran, U., &amp; Bougie, R. (2016). <em>Research methods for business: A skill-building approach</em> (7th ed.). Wiley.</p>
+      <p class="ref-item">Sivakumar, K., &amp; Raj, S. P. (1997). Quality tier competition: How price change influences brand choice. <em>Journal of Marketing, 61</em>(3), 71–84.</p>
+      <p class="ref-item">Sorescu, A., Frambach, R. T., Singh, J., Rangaswamy, A., &amp; Bridges, C. (2011). Innovations in retail business models. <em>Journal of Retailing, 87</em>(S1), S3–S16.</p>
+      <p class="ref-item">Verhoef, P. C., Kannan, P. K., &amp; Inman, J. J. (2015). From multi-channel retailing to omni-channel retailing. <em>Journal of Retailing, 91</em>(2), 174–181.</p>
+      <p class="ref-item">Zeithaml, V. A. (1988). Consumer perceptions of price, quality, and value: A means-end model. <em>Journal of Marketing, 52</em>(3), 2–22.</p>
+      <p class="ref-item">Zeithaml, V. A., Berry, L. L., &amp; Parasuraman, A. (1996). The behavioral consequences of service quality. <em>Journal of Marketing, 60</em>(2), 31–46.</p>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  &copy; 2025 &nbsp;·&nbsp; Research Portfolio &nbsp;·&nbsp; Business Research Methodology
+</footer>
+
+</body>
+</html>
