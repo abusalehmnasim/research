@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Retail Strategy and Customer Loyalty in Bangladesh — Abu Saleh M Nasim</title>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --ink: #1c1c1c;
+  --ink-2: #444;
+  --ink-3: #777;
+  --page: #f8f7f4;
+  --white: #fff;
+  --rule: #ddd;
+  --rule-light: #e8e5e0;
+  --blue: #1a3a5c;
+  --blue-light: #eef3f8;
+}
+
+body {
+  font-family: 'EB Garamond', Georgia, serif;
+  font-size: 18px;
+  line-height: 1.75;
+  color: var(--ink);
+  background: var(--page);
+}
+
+a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
+a:hover { color: var(--ink); }
+
+/* ── TOP BAR ── */
+.topbar {
+  border-bottom: 1px solid var(--rule);
+  background: var(--white);
+  padding: 0 3rem;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.topbar-name {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-2);
+  letter-spacing: 0.01em;
+}
+.topbar-nav {
+  display: flex;
+  gap: 2rem;
+}
+.topbar-nav a {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  color: var(--ink-3);
+  text-decoration: none;
+}
+.topbar-nav a:hover { color: var(--ink); }
+
+/* ── LAYOUT ── */
+.outer {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 4.5rem 2rem 7rem;
+}
+
+/* ── HEADER ── */
+.paper-meta {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  color: var(--ink-3);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 1.25rem;
+}
+
+h1 {
+  font-family: 'EB Garamond', serif;
+  font-size: clamp(1.85rem, 3.5vw, 2.7rem);
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--ink);
+  margin-bottom: 0.6rem;
+}
+
+.subtitle {
+  font-size: 1.15rem;
+  font-style: italic;
+  color: var(--ink-2);
+  margin-bottom: 2rem;
+}
+
+.meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 2rem;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  color: var(--ink-3);
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--rule);
+  margin-bottom: 2.5rem;
+}
+.meta-row strong { color: var(--ink-2); font-weight: 500; }
+
+/* ── KEYWORDS ── */
+.keywords {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  color: var(--ink-3);
+  margin-bottom: 2.5rem;
+}
+.keywords span { color: var(--ink-2); }
+
+/* ── ABSTRACT ── */
+.abstract {
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--rule);
+  padding: 1.5rem 0 1.75rem;
+  margin-bottom: 2.75rem;
+}
+.abstract h2 {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin-bottom: 0.9rem;
+}
+.abstract p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: var(--ink-2);
+}
+
+/* ── BODY SECTIONS ── */
+.section { margin-bottom: 2.75rem; }
+
+.section h2 {
+  font-family: 'EB Garamond', serif;
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--ink);
+  margin-bottom: 0.9rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--rule-light);
+}
+
+.section p {
+  font-size: 17.5px;
+  line-height: 1.85;
+  color: #2a2a2a;
+  margin-bottom: 1rem;
+}
+.section p:last-child { margin-bottom: 0; }
+
+/* ── HYPOTHESIS TABLE ── */
+.hyp-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15.5px;
+  margin-top: 0.75rem;
+}
+.hyp-table th {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  text-align: left;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid var(--rule);
+}
+.hyp-table td {
+  padding: 0.75rem;
+  vertical-align: top;
+  border-bottom: 1px solid var(--rule-light);
+  color: #2a2a2a;
+  line-height: 1.65;
+}
+.hyp-table td:first-child {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--blue);
+  white-space: nowrap;
+  padding-right: 1.25rem;
+  width: 52px;
+}
+.hyp-table tr:last-child td { border-bottom: none; }
+.hyp-table em { font-style: italic; }
+
+/* ── FRAMEWORK ── */
+.framework-figure {
+  border: 1px solid var(--rule);
+  background: var(--white);
+  padding: 2rem 2.5rem 1.5rem;
+  margin: 1.25rem 0;
+}
+.fw-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+  font-size: 15.5px;
+}
+.fw-row:last-of-type { margin-bottom: 0; }
+.fw-node {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--rule);
+  background: var(--page);
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+.fw-node.dv {
+  border-color: var(--blue);
+  color: var(--blue);
+  background: var(--blue-light);
+}
+.fw-arrow {
+  color: var(--ink-3);
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+}
+.fw-mod {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  color: var(--ink-3);
+  font-style: italic;
+  margin-left: 0.5rem;
+}
+.fig-caption {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  color: var(--ink-3);
+  margin-top: 1rem;
+  line-height: 1.5;
+}
+.fig-caption em { font-style: italic; }
+
+/* ── METHOD GRID ── */
+.method-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 1px;
+  border: 1px solid var(--rule);
+  background: var(--rule);
+  margin-top: 0.75rem;
+}
+.method-cell {
+  background: var(--white);
+  padding: 1.25rem 1.25rem 1.1rem;
+}
+.method-cell h3 {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin-bottom: 0.5rem;
+}
+.method-cell p {
+  font-size: 15px;
+  color: var(--ink-2);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ── REFERENCES ── */
+.ref-list { margin-top: 0.75rem; }
+.ref {
+  font-size: 15.5px;
+  line-height: 1.75;
+  color: var(--ink-2);
+  padding: 0.6rem 0;
+  padding-left: 2rem;
+  text-indent: -2rem;
+  border-bottom: 1px solid var(--rule-light);
+}
+.ref:last-child { border-bottom: none; }
+
+/* ── AUTHOR BLOCK ── */
+.author-block {
+  border-top: 1px solid var(--rule);
+  padding-top: 2.5rem;
+  margin-top: 3rem;
+}
+.author-block h2 {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin-bottom: 0.75rem;
+}
+.author-block p {
+  font-size: 16px;
+  color: var(--ink-2);
+  line-height: 1.7;
+}
+
+/* ── FOOTER ── */
+footer {
+  border-top: 1px solid var(--rule);
+  margin-top: 5rem;
+  padding: 1.5rem 3rem;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  color: var(--ink-3);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+@media (max-width: 600px) {
+  .topbar { padding: 0 1.25rem; }
+  .outer { padding: 3rem 1.25rem 5rem; }
+  .framework-figure { padding: 1.25rem 1rem 1rem; }
+  footer { padding: 1.5rem 1.25rem; }
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <span class="topbar-name">Abu Saleh M Nasim</span>
+  <nav class="topbar-nav">
+    <a href="#abstract">Abstract</a>
+    <a href="#framework">Framework</a>
+    <a href="#hypotheses">Hypotheses</a>
+    <a href="#references">References</a>
+  </nav>
+</div>
+
+<div class="outer">
+
+  <p class="paper-meta">Working Paper &nbsp;·&nbsp; Consumer Behavior &amp; Retail Strategy &nbsp;·&nbsp; 2025</p>
+
+  <h1>Retail Strategy and Customer Loyalty in Bangladesh's Modern Grocery Sector</h1>
+  <p class="subtitle">A Theoretical Framework for Shwapno's Sustainable Market Leadership</p>
+
+  <div class="meta-row">
+    <span><strong>Abu Saleh M Nasim</strong></span>
+    <span>Department of Business Administration, Bangladesh University of Professionals</span>
+    <span>Bangladesh</span>
+    <span>2025</span>
+  </div>
+
+  <p class="keywords"><strong>Keywords:</strong> <span>customer loyalty · service quality · brand trust · perceived value-for-money · organized retail · socioeconomic status · Bangladesh · emerging markets</span></p>
+
+  <!-- Abstract -->
+  <div id="abstract" class="abstract">
+    <h2>Abstract</h2>
+    <p>This paper develops a theoretical framework for understanding customer loyalty in Bangladesh's organized grocery retail sector, using Shwapno — the country's dominant grocery chain — as its empirical anchor. Service quality, service innovation, and brand trust are identified as independent variables; perceived value-for-money as a mediating variable; and socioeconomic status as a moderating variable. Six hypotheses are proposed and grounded in established retail theory, including SERVQUAL (Parasuraman, Zeithaml &amp; Berry, 1988), Zeithaml's value model (1988), and Morgan and Hunt's Commitment-Trust Theory (1994). The framework extends Western retail theory to an emerging-market context characterized by significant SES heterogeneity, elevated price sensitivity, and a transitioning retail landscape. The mediated pathway — service innovation driving loyalty through perceived value — is argued to be the most consequential mechanism, with SES amplifying this relationship among lower- and middle-income consumers.</p>
+  </div>
+
+  <!-- Introduction -->
+  <div class="section">
+    <h2>1. Introduction</h2>
+    <p>Bangladesh's retail sector has undergone a structural transformation over the past two decades. Grocery shopping, long dominated by wet markets and informal neighborhood stores, has seen the gradual emergence of organized retail chains. Among these, Shwapno — the retail arm of ACI Logistics Limited — represents the most consequential case in the country's retail history.</p>
+    <p>The company opened its first outlets in 2008, faced near-collapse by 2012, and subsequently rebuilt to operate over 750 stores holding more than half the organized grocery market. Its trajectory offers a rare opportunity to examine how service strategy, value positioning, and brand trust interact to generate consumer loyalty in a market context that the dominant retail literature — largely derived from Western settings — does not adequately address.</p>
+    <p>This paper builds a theoretical framework around that question, applying the methodological structure of Sekaran and Bougie (2016) to define variables, articulate hypotheses, and propose a testable model of loyalty formation in the Bangladeshi grocery context.</p>
+  </div>
+
+  <!-- Problem Statement -->
+  <div class="section">
+    <h2>2. Problem Statement</h2>
+    <p>Organized retail accounts for roughly 2% of Bangladesh's estimated $18 billion retail market. Consumer behavior remains highly fluid — shoppers move freely between modern chains and traditional bazaars, and the behavioral determinants of loyalty in this context are poorly understood in the local academic literature.</p>
+    <p>The central research question is: <em>What factors drive customer loyalty toward organized grocery retailers in Bangladesh, and how do service innovation and perceived value mediate this relationship, moderated by socioeconomic status?</em></p>
+  </div>
+
+  <!-- Framework -->
+  <div id="framework" class="section">
+    <h2>3. Research Questions</h2>
+    <p>Four specific research questions follow from the problem statement:</p>
+    <p>RQ1: Does perceived service quality positively influence customer loyalty in Bangladesh's organized grocery retail sector?</p>
+    <p>RQ2: Does perceived value-for-money mediate the relationship between service innovation and customer loyalty?</p>
+    <p>RQ3: Does consumer socioeconomic status moderate the relationship between value-for-money perception and customer loyalty?</p>
+    <p>RQ4: What role does brand trust play in sustaining long-term customer loyalty in the Bangladeshi retail context?</p>
+  </div>
+
+  <div class="section">
+    <h2>4. Research Objectives</h2>
+    <p>This study pursues four interrelated objectives: to examine the relationship between service quality and customer loyalty in organized grocery retail in Bangladesh; to investigate whether perceived value-for-money mediates the effect of service innovation on customer loyalty; to determine whether socioeconomic status moderates the value-for-money to customer loyalty relationship; and to assess the influence of brand trust on customer loyalty in the context of Shwapno's market positioning.</p>
+  </div>
+
+  <div class="section">
+    <h2>5. Literature Review</h2>
+    <p><em>5.1 Service Quality and Customer Loyalty.</em> Service quality has a long track record in retail research as a predictor of loyalty. The SERVQUAL model (Parasuraman, Zeithaml, &amp; Berry, 1988) established five dimensions — tangibles, reliability, responsiveness, assurance, and empathy — that have proven robust across diverse retail contexts. For grocery retail specifically, Dabholkar, Thorpe, and Rentz (1996) adapted this framework into the Retail Service Quality Scale (RSQS), which better captures the physical and interactive realities of a store environment. Shwapno's operational recovery under Managing Director Sabbir Hasan Nasir was built directly on service quality investment: store layouts were redesigned with hygiene and navigation in mind, staff training was systematized, and supply chains were restructured to deliver fresher produce through direct farmer sourcing — all mirroring what the literature identifies as the primary levers of consumer trust and repeat patronage (Zeithaml, Berry, &amp; Parasuraman, 1996).</p>
+    <p><em>5.2 Service Innovation and Perceived Value-for-Money.</em> Service innovation in retail encompasses new product formats, pricing strategies, technology deployments, and delivery systems. Sorescu et al. (2011) argue that retail innovations matter when they enhance the consumer value proposition in a meaningful way. Zeithaml (1988) defines perceived value-for-money (PVM) as the consumer's overall assessment of what is received relative to what is paid. Shwapno's 2024 Beef and Potato Combo at Tk 160 exemplifies this dynamic — simultaneously a practical offering and a public statement of value alignment during a period of economic difficulty. In a market where supermarket shopping has historically carried an upmarket association, PVM is especially critical, and Shwapno's transparent pricing communication deliberately repositioned the brand toward ordinary households.</p>
+    <p><em>5.3 Brand Trust and Customer Loyalty.</em> Chaudhuri and Holbrook (2001) define brand trust as the consumer's willingness to rely on a brand to do what it says it will do. In the grocery context, this trust is built through consistent product quality, pricing transparency, and food safety signals. Shwapno became the first retailer in South and Southeast Asia to apply GLOBALG.A.P. standards to its farmer partnerships and obtained HACCP food safety certification — external, verifiable signals of institutional commitment. Morgan and Hunt's (1994) Commitment-Trust Theory holds that trust and commitment together reduce consumer uncertainty and build durable relationships, a dynamic Shwapno reinforces through supply chain transparency and social inclusion practices.</p>
+    <p><em>5.4 Socioeconomic Status as a Moderating Variable.</em> Socioeconomic status — income, education, and occupation — is a well-documented moderator of consumer behavior (Sivakumar &amp; Raj, 1997). In Bangladesh's stratified economy, higher-income consumers may weight ambience, variety, and hygiene most heavily, while middle- and lower-income shoppers are more sensitive to price and convenience (Rahman, 2013). Shwapno's pseudo-equity franchise model, which enables neighborhood-level store tailoring, reflects an implicit operationalization of this moderation effect.</p>
+    <p><em>5.5 Technological Integration and Omnichannel Retail.</em> Verhoef, Kannan, and Inman (2015) argue that seamless channel integration positively influences customer satisfaction and retention. Shwapno has deployed SAP enterprise systems and proprietary analytics tools linking SKU-level sales data to neighborhood demographics, and its e-commerce investments alongside physical expansion are consistent with the omnichannel paradigm.</p>
+  </div>
+
+  <div id="framework" class="section">
+    <h2>6. Theoretical Framework</h2>
+    <p>The framework integrates three independent variables — service quality, service innovation, and brand trust — as direct antecedents of customer loyalty. Service innovation also operates indirectly, working through perceived value-for-money before influencing loyalty. That mediated path is moderated by socioeconomic status.</p>
+
+    <div class="framework-figure">
+      <div class="fw-row">
+        <span class="fw-node">Service Quality</span>
+        <span class="fw-arrow">————————————————</span>
+        <span class="fw-arrow">&#8594;</span>
+        <span class="fw-node dv">Customer Loyalty</span>
+      </div>
+      <div class="fw-row">
+        <span class="fw-node">Service Innovation</span>
+        <span class="fw-arrow">&#8594;</span>
+        <span class="fw-node">Perceived Value-for-Money</span>
+        <span class="fw-arrow">&#8594;</span>
+        <span class="fw-mod">(moderated by SES)</span>
+      </div>
+      <div class="fw-row">
+        <span class="fw-node">Brand Trust</span>
+        <span class="fw-arrow">————————————————</span>
+        <span class="fw-arrow">&#8594;</span>
+      </div>
+      <p class="fig-caption"><em>Figure 1.</em> Conceptual model of customer loyalty in organized grocery retail. SES = socioeconomic status; PVM = perceived value-for-money. Arrows denote hypothesized directional relationships.</p>
+    </div>
+
+    <p>Shwapno's operational logic maps directly onto this structure. Service quality — rebuilt through store redesign, staff training, and direct farmer sourcing — forms the entry point. Innovations such as the Tk 160 Beef and Potato Combo create perceived value that precedes loyalty formation. Brand trust, established through GLOBALG.A.P. and HACCP certification, operates as an independent driver. Socioeconomic status determines how much weight any given consumer places on price-based value signals.</p>
+  </div>
+
+  <!-- Hypotheses -->
+  <div id="hypotheses" class="section">
+    <h2>7. Hypotheses</h2>
+    <table class="hyp-table">
+      <thead>
+        <tr>
+          <th>H</th>
+          <th>Statement</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>H&#8321;</td>
+          <td><em>Higher perceived service quality at Shwapno stores is positively associated with greater customer loyalty.</em> Grounded in SERVQUAL (Parasuraman et al., 1988) and the Retail Service Quality Scale (Dabholkar et al., 1996).</td>
+        </tr>
+        <tr>
+          <td>H&#8322;</td>
+          <td><em>Service innovation at Shwapno positively influences customer loyalty.</em> Drawing on Sorescu et al.'s (2011) retail innovation framework.</td>
+        </tr>
+        <tr>
+          <td>H&#8323;</td>
+          <td><em>Perceived value-for-money mediates the relationship between service innovation and customer loyalty.</em> Consistent with Zeithaml's (1988) means-end value model.</td>
+        </tr>
+        <tr>
+          <td>H&#8324;</td>
+          <td><em>Socioeconomic status moderates the PVM–loyalty relationship, such that the association is stronger for lower- and middle-income consumers.</em> Based on Sivakumar and Raj (1997).</td>
+        </tr>
+        <tr>
+          <td>H&#8325;</td>
+          <td><em>Brand trust in Shwapno is positively related to customer loyalty.</em> Grounded in Morgan and Hunt's (1994) Commitment-Trust Theory.</td>
+        </tr>
+        <tr>
+          <td>H&#8326;</td>
+          <td><em>Omnichannel service integration is positively associated with customer loyalty at Shwapno.</em> Consistent with Verhoef, Kannan, and Inman (2015).</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Methodology -->
+  <div class="section">
+    <h2>8. Proposed Methodology</h2>
+    <p>The study adopts a quantitative, deductive, cross-sectional survey design consistent with the hypothetico-deductive approach of Sekaran and Bougie (2016). Data collection targets Shwapno customers aged 18 and above across Dhaka, Chittagong, and Sylhet, using stratified random sampling with SES-defined strata.</p>
+    <div class="method-grid">
+      <div class="method-cell">
+        <h3>Sample</h3>
+        <p>350–400 respondents, stratified by household income bracket</p>
+      </div>
+      <div class="method-cell">
+        <h3>Instrument</h3>
+        <p>Validated scales: RSQS, Zeithaml value, Chaudhuri &amp; Holbrook brand trust, Oliver loyalty</p>
+      </div>
+      <div class="method-cell">
+        <h3>Analysis</h3>
+        <p>Multiple regression (H&#8321;, H&#8322;, H&#8325;, H&#8326;); PROCESS macro for mediation; hierarchical moderated regression for H&#8324;</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Expected Findings -->
+  <div class="section">
+    <h2>9. Expected Findings and Contributions</h2>
+    <p>Based on both the theoretical literature and Shwapno's documented operational history, support for all six hypotheses is anticipated. The most significant expected finding is the mediated pathway: service innovation driving loyalty through perceived value-for-money, with SES amplifying this relationship among lower- and middle-income consumers. Brand trust is expected to emerge as a robust, independent predictor of loyalty.</p>
+    <p>The primary theoretical contribution lies in extending retail service quality and value theory to an emerging-market grocery context where SES heterogeneity is pronounced and price sensitivity shapes behavior in ways that Western-centric models do not fully capture. Practically, the findings should provide Shwapno and similar retailers with clearer guidance on which investments — store experience, digital capabilities, pricing communication — produce the strongest loyalty outcomes across different consumer segments.</p>
+  </div>
+
+  <!-- Conclusion -->
+  <div class="section">
+    <h2>10. Conclusion</h2>
+    <p>This paper has developed a theoretically grounded framework for understanding customer loyalty in Bangladesh's organized grocery retail sector. Service quality, service innovation, and brand trust are positioned as independent antecedents; perceived value-for-money as a mediating mechanism; and socioeconomic status as a moderating condition — all feeding into customer loyalty as the central outcome.</p>
+    <p>The framework's primary contribution is in extending established retail theory to an emerging-market context where SES heterogeneity is marked and price sensitivity shapes consumer behavior in ways that Western-derived models do not fully capture. Shwapno's trajectory from near-closure to market leadership provides both empirical grounding and practical relevance for the hypotheses proposed here. Testing these with primary survey data would add meaningfully to the academic literature on retail loyalty in South Asia.</p>
+  </div>
+
+  <!-- References -->
+  <div id="references" class="section">
+    <h2>References</h2>
+    <div class="ref-list">
+      <p class="ref">Baron, R. M., &amp; Kenny, D. A. (1986). The moderator–mediator variable distinction in social psychological research: Conceptual, strategic, and statistical considerations. <em>Journal of Personality and Social Psychology, 51</em>(6), 1173–1182.</p>
+      <p class="ref">Chaudhuri, A., &amp; Holbrook, M. B. (2001). The chain of effects from brand trust and brand affect to brand performance: The role of brand loyalty. <em>Journal of Marketing, 65</em>(2), 81–93.</p>
+      <p class="ref">Dabholkar, P. A., Thorpe, D. I., &amp; Rentz, J. O. (1996). A measure of service quality for retail stores: Scale development and validation. <em>Journal of the Academy of Marketing Science, 24</em>(1), 3–16.</p>
+      <p class="ref">Morgan, R. M., &amp; Hunt, S. D. (1994). The commitment–trust theory of relationship marketing. <em>Journal of Marketing, 58</em>(3), 20–38.</p>
+      <p class="ref">Oliver, R. L. (1999). Whence consumer loyalty? <em>Journal of Marketing, 63</em>(Special Issue), 33–44.</p>
+      <p class="ref">Parasuraman, A., Zeithaml, V. A., &amp; Berry, L. L. (1988). SERVQUAL: A multiple-item scale for measuring consumer perceptions of service quality. <em>Journal of Retailing, 64</em>(1), 12–40.</p>
+      <p class="ref">Rahman, M. (2013). Determinants of superstore shopping in Bangladesh: An empirical study. <em>Asian Journal of Business and Management Sciences, 2</em>(11), 78–89.</p>
+      <p class="ref">Sekaran, U., &amp; Bougie, R. (2016). <em>Research methods for business: A skill-building approach</em> (7th ed.). Wiley.</p>
+      <p class="ref">Sivakumar, K., &amp; Raj, S. P. (1997). Quality tier competition: How price change influences brand choice and category choice. <em>Journal of Marketing, 61</em>(3), 71–84.</p>
+      <p class="ref">Sorescu, A., Frambach, R. T., Singh, J., Rangaswamy, A., &amp; Bridges, C. (2011). Innovations in retail business models. <em>Journal of Retailing, 87</em>(S1), S3–S16.</p>
+      <p class="ref">Verhoef, P. C., Kannan, P. K., &amp; Inman, J. J. (2015). From multi-channel retailing to omni-channel retailing. <em>Journal of Retailing, 91</em>(2), 174–181.</p>
+      <p class="ref">Zeithaml, V. A. (1988). Consumer perceptions of price, quality, and value: A means-end model and synthesis of evidence. <em>Journal of Marketing, 52</em>(3), 2–22.</p>
+      <p class="ref">Zeithaml, V. A., Berry, L. L., &amp; Parasuraman, A. (1996). The behavioral consequences of service quality. <em>Journal of Marketing, 60</em>(2), 31–46.</p>
+    </div>
+  </div>
+
+  <div class="author-block">
+    <h2>Author</h2>
+    <p><strong>Abu Saleh M Nasim</strong><br>
+    Department of Business Administration, Bangladesh University of Professionals, Bangladesh<br>
+    <a href="mailto:23230114121@student.bup.edu.bd">23230114121@student.bup.edu.bd</a></p>
+  </div>
+
+</div>
+
+<footer>
+  <span>Abu Saleh M Nasim &nbsp;·&nbsp; 2025</span>
+  <span>Retail Strategy &amp; Consumer Behavior · Bangladesh</span>
+</footer>
+
+</body>
+</html>
